@@ -1,0 +1,32 @@
+{
+  "name": "my-notes-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx dotenv run -- node-pg-migrate up && next dev",
+    "build": "npx dotenv run -- node-pg-migrate up && next build",
+    "start": "npx dotenv run -- node-pg-migrate up && next start",
+    "lint": "eslint",
+    "migrate:up": "npx dotenv run -- node-pg-migrate up",
+    "migrate:down": "npx dotenv run -- node-pg-migrate down",
+    "migrate:create": "node-pg-migrate create --migration-file-language sql"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "node-pg-migrate": "^9.0.1",
+    "pg": "^8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
