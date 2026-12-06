@@ -1,4 +1,3 @@
-// server/infrastructure/config.ts
 export const app_config = {
   db: {
     maxConnections: 10,
