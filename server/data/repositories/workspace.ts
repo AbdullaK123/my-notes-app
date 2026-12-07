@@ -17,7 +17,7 @@ export async function create(
     return result.rows[0]
 }
 
-export async function getById(id: string, userId: string): Promise<Workspace> {
+export async function getById(id: string, userId: string): Promise<Workspace | null> {
     const result = await pool.query<Workspace>(
         `
         SELECT *
@@ -26,7 +26,7 @@ export async function getById(id: string, userId: string): Promise<Workspace> {
         `,
         [id, userId]
     )
-    return result.rows[0]
+    return result.rows[0] ?? null
 }
 
 export async function getByUserId(userId: string): Promise<Workspace[]> {
@@ -41,7 +41,7 @@ export async function getByUserId(userId: string): Promise<Workspace[]> {
     return result.rows
 }
 
-export async function update(id: string, userId: string, name?: string, description?: string): Promise<Workspace> {
+export async function update(id: string, userId: string, name?: string, description?: string): Promise<Workspace | null> {
     const result = await pool.query<Workspace>(
         `
         UPDATE workspaces
@@ -55,7 +55,7 @@ export async function update(id: string, userId: string, name?: string, descript
         `,
         [id, userId, name, description]
     )
-    return result.rows[0]
+    return result.rows[0] ?? null
 }
 
 export async function deleteOne(id: string, userId: string): Promise<boolean> {
