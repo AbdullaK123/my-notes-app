@@ -1,5 +1,5 @@
 export * as ChunkRepository from "./chunk"
-export * as ItemRespository from "./item"
-export * as SessionRespository from "./sessions"
+export * as ItemRepository from "./item"
+export * as SessionRepository from "./sessions"
 export * as UserRepository from "./users"
-export * as WorkspaceRespository from "./workspace"
+export * as WorkspaceRepository from "./workspace"

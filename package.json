@@ -12,6 +12,7 @@
     "migrate:create": "node-pg-migrate create --migration-file-language sql"
   },
   "dependencies": {
+    "argon2": "^0.45.2",
     "next": "16.5.0",
     "node-pg-migrate": "^9.0.1",
     "pg": "^8.23.1",
